@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: reroute-postgres
+    environment:
+      POSTGRES_USER: reroute
+      POSTGRES_PASSWORD: reroute_dev_password
+      POSTGRES_DB: reroute_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U reroute"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - reroute-network
+
+networks:
+  reroute-network:
+    driver: bridge
+
+volumes:
+  postgres_data:

@@ -1,0 +1,285 @@
+.restaurant-dashboard {
+  padding-bottom: 60px;
+  background: var(--bg-primary);
+  min-height: 100vh;
+}
+
+.rest-header,
+.dashboard-header {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), transparent);
+  border-bottom: 1px solid var(--border-primary);
+  padding: 48px 32px;
+  text-align: center;
+  position: relative;
+}
+
+.rest-header::before,
+.dashboard-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--yellow-neon), transparent);
+}
+
+.rest-header h1,
+.dashboard-header h1 {
+  font-size: 42px;
+  margin-bottom: 12px;
+  color: var(--yellow-neon);
+  font-weight: 900;
+}
+
+.rest-header p,
+.dashboard-header p {
+  font-size: 18px;
+  color: var(--text-secondary);
+}
+
+.restaurant-selector {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px;
+  font-size: 14px;
+  border: 2px solid #d5dce3;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.info-item label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #7f8c8d;
+  letter-spacing: 0.5px;
+}
+
+.info-item .value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.prefs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.pref-tag {
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.metrics-row {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.metric-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-left: 4px solid #f39c12;
+}
+
+.metric-icon {
+  font-size: 32px;
+  min-width: 40px;
+  text-align: center;
+}
+
+.metric-content {
+  flex: 1;
+}
+
+.metric-box .metric-label {
+  font-size: 12px;
+  color: #7f8c8d;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.metric-box .metric-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Form */
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.form-header h2 {
+  margin: 0;
+}
+
+.surplus-form {
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 6px;
+  border-left: 4px solid #f39c12;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* Events Table */
+.events-table {
+  margin-top: 16px;
+  border: 1px solid #ecf0f1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 80px 1fr 120px 100px 100px;
+  gap: 12px;
+  padding: 12px;
+  background: #ecf0f1;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #7f8c8d;
+  border-bottom: 2px solid #d5dce3;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 120px 100px 100px;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid #ecf0f1;
+  font-size: 13px;
+  align-items: center;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.col-id {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.col-food {
+  color: #7f8c8d;
+}
+
+.col-quantity {
+  color: #f39c12;
+  font-weight: 500;
+}
+
+.col-status {
+  text-align: center;
+}
+
+.col-time {
+  text-align: right;
+  color: #95a5a6;
+  font-size: 12px;
+}
+
+/* Tips */
+.tips-card {
+  background: linear-gradient(135deg, #ecf5ff 0%, #fff4e6 100%);
+  border-left: 4px solid #f39c12;
+}
+
+.tips-card h2 {
+  color: #2c3e50;
+  margin-bottom: 16px;
+}
+
+.tips-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tips-list li {
+  padding: 12px;
+  margin-bottom: 8px;
+  background: white;
+  border-radius: 6px;
+  border-left: 3px solid #f39c12;
+  font-size: 14px;
+  color: #2c3e50;
+  line-height: 1.5;
+}
+
+.tips-list li:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .table-header,
+  .table-row {
+    grid-template-columns: 1fr;
+  }
+
+  .col-time {
+    text-align: left;
+  }
+}
